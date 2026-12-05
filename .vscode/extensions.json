@@ -1,10 +1,10 @@
 {
     "recommendations": [
         "fwcd.kotlin",
-        "mathiasfrohlich.kotlin",
-        "vscjava.vscode-java-pack",
+        // "mathiasfrohlich.kotlin",  // fwcd.kotlin と機能が重複する
+        // "vscjava.vscode-java-pack",  // メモリ消費が大きいため使わない
         "yzhang.markdown-all-in-one",
-        "gitpod.gitpod-flex",
+        // "gitpod.gitpod-flex",
         "github.vscode-github-actions"
     ]
 }
