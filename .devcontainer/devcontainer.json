@@ -3,5 +3,6 @@
     "build": {
         "dockerfile": "./Dockerfile"
     },
+    "remoteUser": "gitpod",
     "onCreateCommand": "./setup.sh"
 }
