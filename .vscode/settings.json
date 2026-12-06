@@ -1,13 +1,6 @@
 {
     "terminal.integrated.defaultProfile.linux": "bash",
-    "java.compile.nullAnalysis.mode": "automatic",
-    "java.configuration.runtimes": [
-        {
-            "name": "JavaSE-17",
-            "path": "/home/gitpod/.sdkman/candidates/java/current",
-            "default": true
-        }
-    ],
     "kotlin.java.home": "/home/gitpod/.sdkman/candidates/java/current",
-    "java.jdt.ls.java.home": "/home/gitpod/.sdkman/candidates/java/current"
+    "kotlin.indexing.enabled": false,  // 補完を弱めてでも起動負荷を下げて KLS クラッシュを防ぐ
+    "kotlin.java.opts": "-Xmx2g"
 }
