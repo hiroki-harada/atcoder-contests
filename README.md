@@ -922,6 +922,12 @@ $ ojd
 | B: Arrays                                     | G    | 計算        | 2026/05/09 | ---------- |
 | C: Long Sequence                              | G+   | 累積和/工夫 | 2026/05/09 | ---------- |
 
+
+| [No. 487](https://atcoder.jp/contests/abc487) | rank | type | tried at   | ---------- |
+| --------------------------------------------- | ---- | ---- | ---------- | ---------- |
+| A: Inch                                       | G-   | 計算 | 2026/12/05 | ---------- |
+| B: D/vided by 2                               | G    | 数学 | 2026/12/05 | ---------- |
+
 -----
 
 | [No. 4xx](https://atcoder.jp/contests/abc4xx) | rank | type | tried at   | ---------- |
